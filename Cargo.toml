@@ -1,0 +1,22 @@
+[package]
+name = "board-view"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = { version = "0.31.1", default-features = false, features = ["wgpu","glow","default_fonts","x11","wayland"] }
+anyhow = "1"
+geo = {version="0.31",default-features=false}
+rstar = "0.12"
+earcutr = "0.4"
+roxmltree = "0.21"
+serde = { version="1", features=["derive"] }
+serde_json = "1"
+zip = { version="4.6", default-features=false, features=["deflate"] }
+image = {version="0.25", default-features=false,features=["png"]}
+tempfile = "3"
+sha2 = "0.10"
+
+[profile.release]
+opt-level = 2
+strip = true

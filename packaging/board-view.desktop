@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Boardview
+GenericName=PCB viewer
+Comment=Inspect KiCad and Gerber nets in 2D and exploded 3D
+Comment[vi]=Lần mạch KiCad và Gerber trên bản đồ 2D và tách lớp 3D
+Exec=board-view %f
+Icon=board-view
+Terminal=false
+Categories=Engineering;Electronics;Development;
+Keywords=PCB;KiCad;Gerber;Boardview;net;via;
+StartupWMClass=board-view

@@ -1,0 +1,8 @@
+/target/
+/dist/
+*.kicad_*
+*.gbr
+*.drl
+*.zip
+Boardview-3D.html
+KE_HOACH_BOARDVIEW.md
